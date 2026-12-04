@@ -448,6 +448,25 @@ const GLOSSARY = [
   "menus": []
  },
  {
+  "id": "simulation-ledger",
+  "kr": "시뮬레이션 원장",
+  "en": "Simulation Ledger",
+  "abbr": "",
+  "desc": "Extension Ledger의 한 종류로, 외화평가(FAGL_FCV)처럼 실제 전기 전에 결과를 미리 볼 때 쓰는 원장이다. FINSC_LEDGER에서 정의해 평가영역·회계원칙에 연결해 두면 FAGL_FCV 선택 화면에서 지정할 수 있다. 테스트 모드처럼 보이지만 ACDOCA에 S로 시작하는 문서가 실제로 생겨 리포트로 분석할 수 있고, 리셋·삭제 실행으로 지울 수 있다. 특수목적원장(SPL)과는 다른 개념이다.",
+  "area": "close",
+  "items": [],
+  "terms": [
+   "ledger",
+   "general-ledger",
+   "special-purpose-ledger"
+  ],
+  "menus": [
+   "FINSC_LEDGER",
+   "FAGL_FCV",
+   "FAGLL03"
+  ]
+ },
+ {
   "id": "line-item",
   "kr": "개별항목",
   "en": "Line Item",
@@ -527,6 +546,8 @@ const GLOSSARY = [
   ],
   "terms": [
    "special-gl-account",
+   "statistical-offsetting-entry",
+   "free-offsetting-entry",
    "down-payment",
    "reconciliation-account"
   ],
@@ -551,6 +572,8 @@ const GLOSSARY = [
   ],
   "terms": [
    "special-gl-indicator",
+   "statistical-offsetting-entry",
+   "free-offsetting-entry",
    "down-payment",
    "reconciliation-account"
   ],
@@ -560,6 +583,131 @@ const GLOSSARY = [
    "XD01",
    "XD05",
    "S_ALR_87012179"
+  ]
+ },
+ {
+  "id": "statistical-offsetting-entry",
+  "kr": "자동 통계 상계전기",
+  "en": "Automatic Offsetting Entry (Statistical)",
+  "abbr": "",
+  "desc": "특별GL의 한 유형이다. 미리 정한 상계계정으로 2라인을 전기한다. 지급보증·보증금이 여기다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "noted-item",
+   "free-offsetting-entry",
+   "special-gl-indicator",
+   "special-gl-account"
+  ]
+ },
+ {
+  "id": "free-offsetting-entry",
+  "kr": "자유 정의 상계전기",
+  "en": "Free Offsetting Entry",
+  "abbr": "",
+  "desc": "특별GL의 한 유형이다. 입력할 때 상계할 총계정원장 계정을 직접 정하는 2라인 전기다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "noted-item",
+   "statistical-offsetting-entry",
+   "special-gl-indicator",
+   "special-gl-account"
+  ]
+ },
+ {
+  "id": "telegraphic-transfer",
+  "kr": "전신환",
+  "en": "Telegraphic Transfer",
+  "abbr": "T/T",
+  "desc": "은행 계좌로 직접 송금하는 결제 방식이다. 선 T/T는 선적 전 지급, 후 T/T는 선적 뒤 지급(O/A)이다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "letter-of-credit",
+   "documentary-collection"
+  ]
+ },
+ {
+  "id": "letter-of-credit",
+  "kr": "신용장",
+  "en": "Letter of Credit",
+  "abbr": "L/C",
+  "desc": "은행이 지급을 보증하는 결제 방식이다. 일람불(At sight)과 유산스(Usance)는 신용장 안에서의 지급 시점 구분이다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "telegraphic-transfer",
+   "documentary-collection",
+   "at-sight",
+   "usance"
+  ]
+ },
+ {
+  "id": "documentary-collection",
+  "kr": "추심",
+  "en": "Documentary Collection",
+  "abbr": "",
+  "desc": "은행이 선적서류를 건네며 대금을 받는 결제 방식이다. 지급인도(D/P)는 서류와 바꾼 그 자리에서 대금을 받고, 인수인도(D/A)는 어음을 인수한 뒤 만기일에 받는다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "telegraphic-transfer",
+   "letter-of-credit",
+   "bill-of-exchange"
+  ]
+ },
+ {
+  "id": "at-sight",
+  "kr": "일람불",
+  "en": "At Sight",
+  "abbr": "",
+  "desc": "신용장 안의 지급 시점 구분이다. 서류를 인수하는 즉시 대금을 지급한다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "usance",
+   "letter-of-credit"
+  ]
+ },
+ {
+  "id": "usance",
+  "kr": "유산스",
+  "en": "Usance",
+  "abbr": "",
+  "desc": "신용장 안의 지급 시점 구분이다. 어음 만기일에 이자를 더해 대금을 지급한다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "at-sight",
+   "letter-of-credit"
+  ]
+ },
+ {
+  "id": "bill-of-exchange",
+  "kr": "환어음",
+  "en": "Bill of Exchange",
+  "abbr": "",
+  "desc": "대금 지급을 약속하는 어음이다. 수출자가 환어음과 선적서류를 매입은행에 제시하면 은행이 어음을 매입(할인)해 대금을 미리 지급한다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "documentary-collection",
+   "negotiation",
+   "letter-of-credit"
+  ]
+ },
+ {
+  "id": "negotiation",
+  "kr": "네고",
+  "en": "Negotiation",
+  "abbr": "",
+  "desc": "수출자 쪽 일이다. 수출자가 환어음과 선적서류를 매입은행에 제시하면 은행이 어음을 매입(할인)하고 대금을 먼저 지급한다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "bill-of-exchange",
+   "letter-of-credit"
   ]
  },
  {
@@ -573,7 +721,9 @@ const GLOSSARY = [
   "terms": [
    "open-item-management",
    "clearing",
-   "line-item"
+   "line-item",
+   "statistical-offsetting-entry",
+   "free-offsetting-entry"
   ]
  },
  {
@@ -1533,6 +1683,30 @@ const GLOSSARY = [
    "KA23",
    "KAH1",
    "F-04"
+  ]
+ },
+ {
+  "id": "confirmation",
+  "kr": "실적 확정",
+  "en": "Confirmation",
+  "abbr": "",
+  "desc": "생산오더 공정(Operation)의 작업 완료를 확정하는 일이다. 확정하면 그 공정의 활동량이 원가로 바뀌고, 백플러시로 자재가 소급 출고된다. CO11N으로 입력하고, 잘못 입력한 확정은 CO13으로 취소한다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "milestone-confirmation"
+  ]
+ },
+ {
+  "id": "milestone-confirmation",
+  "kr": "마일스톤 컨펌",
+  "en": "Milestone Confirmation",
+  "abbr": "",
+  "desc": "실적 확정의 한 방식이다. 여러 공정 중 일부를 마일스톤으로 정해 두면, 그 마일스톤 공정만 확정해도 앞의 공정들이 같은 수량으로 자동 확정된다. 마일스톤은 공정의 제어키에 표시한다. 여러 개면 순서대로 확정해야 한다. 컨펌이 늦으면 원가·재고가 결산에 안 잡힌다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "confirmation"
   ]
  },
  {
