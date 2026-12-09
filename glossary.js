@@ -1887,7 +1887,21 @@ const GLOSSARY = [
   "terms": [
    "company-code",
    "company",
-   "clearing"
+   "clearing",
+   "intercompany-price"
+  ]
+ },
+ {
+  "id": "intercompany-price",
+  "kr": "회사 간 가격",
+  "en": "Intercompany Price (Transfer Price)",
+  "abbr": "",
+  "desc": "그룹 내 회사끼리 물건·서비스를 주고받을 때 매기는 가격. SD에서는 PI01(회사 간 가격) 조건으로 잡고, 회사 간 청구서(청구유형 IV)에서는 IV01이 PI01을 참조해 같은 값을 가져간다. MM 쪽은 구매정보레코드의 PPR0 조건이다. 손익센터회계(CO) 내부 가격(다중평가·이전가격)과는 다른 갈래다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "intercompany",
+   "intercompany-elimination"
   ]
  },
  {
