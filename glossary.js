@@ -1814,10 +1814,38 @@ const GLOSSARY = [
   "terms": [
    "operating-concern",
    "profit-center",
-   "vkoa"
+   "vkoa",
+   "imputed-interest",
+   "cost-of-capital"
   ],
   "menus": [
    "KE24"
+  ]
+ },
+ {
+  "id": "imputed-interest",
+  "kr": "산정이자",
+  "en": "Imputed Interest",
+  "abbr": "",
+  "desc": "자산에 묶인 자본 때문에 잃게 되는 이자 이익이다. FI-AA 산정이자는 고정자산 갈래로, 감가상각처럼 계산해 이자용 계정에 전기하고 코스트센터에도 귀속할 수 있다. FI-AR 산정이자는 연체 금액에 대해 계산하고 정보 제공용으로만 쓰이며 전표는 안 생긴다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "cost-of-capital",
+   "profitability-analysis"
+  ]
+ },
+ {
+  "id": "cost-of-capital",
+  "kr": "자본비용",
+  "en": "Cost of Capital",
+  "abbr": "",
+  "desc": "자본을 쓰는 데 드는 비용이다. 사업부가 재고를 많이 쌓아두면 그만큼 자본이 묶이는데, 그 비용(기회비용)을 사업부 손익에 매겨 재고를 줄이라는 신호를 준다. 실제 돈이 오가지 않는 관리회계 목적이다. 재고 전용으로 자동 계산하는 SAP 표준 기능은 확인되지 않았고, 실무에서는 재고 금액 × 이자율 × 보유 기간으로 구한 뒤 CO 배부 사이클·CO-PA 가치필드·반복분개로 사업부 손익에 매긴다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "imputed-interest",
+   "profitability-analysis"
   ]
  },
  {
@@ -1888,7 +1916,8 @@ const GLOSSARY = [
    "company-code",
    "company",
    "clearing",
-   "intercompany-price"
+   "intercompany-price",
+   "intercompany-loan"
   ]
  },
  {
@@ -1902,6 +1931,45 @@ const GLOSSARY = [
   "terms": [
    "intercompany",
    "intercompany-elimination"
+  ]
+ },
+ {
+  "id": "global-template",
+  "kr": "글로벌 템플릿",
+  "en": "Global Template",
+  "abbr": "",
+  "desc": "전 법인이 같이 쓰는 설계 묶음이다. 업무 프로세스·설정(컨피그)·데이터 기준·통제·배포 자산(마이그레이션 규칙·테스트 시나리오·교육 자료·배포 체크리스트)이 들어간다. 범위는 세 층이다. 코어층은 전사 공통(그룹 계정체계·마스터 구조·O2C/P2P 뼈대·보고·그룹 결산), 국가층은 나라별 의무(세무·전자세금계산서·법정 보고·급여 인터페이스·문서번호·언어), 로컬층은 협의 가능 범위(창고 실무·현지 판매 방식·기존 리포트)다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "rollout",
+   "roll-in",
+   "chart-of-accounts"
+  ]
+ },
+ {
+  "id": "rollout",
+  "kr": "롤아웃",
+  "en": "Rollout",
+  "abbr": "",
+  "desc": "글로벌 템플릿을 각 법인·사이트에 웨이브(차수)별로 펼치는 일이다. SAP 공식 문서(B1.23 Rollout Strategy) 기준으로는 빅뱅과 단계적(모듈별·사업부별·지역별) 두 가지 방식이 있다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "global-template"
+  ]
+ },
+ {
+  "id": "roll-in",
+  "kr": "롤인",
+  "en": "Roll-in",
+  "abbr": "",
+  "desc": "글로벌 템플릿을 넓혀가는 세 가지 추진 모델 중 하나다. 작은 저위험 자회사에서 먼저 시작해 템플릿을 바깥으로 넓혀간다. 본사 먼저(중앙집중형), 전 시장 동시 설계(글로벌형)와 나란히 비교되는 모델 이름이다. SAP 공식 문서에서는 '템플릿 프로젝트 뒤 롤아웃 프로젝트'라는 표현을 쓰고, 롤인이라는 말은 현장 가이드에서 쓰는 모델 이름이다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "global-template",
+   "rollout"
   ]
  },
  {
@@ -2380,13 +2448,41 @@ const GLOSSARY = [
   "terms": [
    "production-costing",
    "statistical-order",
-   "material-ledger"
+   "material-ledger",
+   "co-product",
+   "joint-production"
   ],
   "menus": [
    "CK11N",
    "CK24",
    "CK40N",
    "KKS1"
+  ]
+ },
+ {
+  "id": "co-product",
+  "kr": "연산품",
+  "en": "Co-product",
+  "abbr": "",
+  "desc": "공동생산에서 같이 나온 제품 중 주된 것들이다. 총원가를 배분 구조(동등수 비율)로 나눠 가져간다. 예: 총원가 200, 배분 구조 3:2면 A 120, B 80. 입고는 이동유형 101이다. 자재마스터에 연산품 지표를 켜고, 배분 구조는 자재마스터 원가 뷰에 두며 생산버전마다 따로 둘 수 있다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "joint-production",
+   "by-product-accounting"
+  ]
+ },
+ {
+  "id": "joint-production",
+  "kr": "공동생산",
+  "en": "Joint Production",
+  "abbr": "",
+  "desc": "한 공정에서 제품이 두 개 이상 같이 나오는 일이다. 연산품과 부산물이 함께 나올 수 있다. 연산품은 총원가를 배분 구조로 나눠 갖고, 부산물은 순실현가치(NRV)로 평가해 총원가에서 먼저 뺀다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "co-product",
+   "by-product-accounting"
   ]
  },
  {
@@ -4029,7 +4125,52 @@ const GLOSSARY = [
   "desc": "IFRS 9 기준 금융자산. 상각후원가(AC)·기타포괄손익 공정가치(FVOCI)·당기손익 공정가치(FVPL)로 측정 범주를 나누고, 유효이자율법으로 상각한다. 차입원가 자본화·코딩블록 확장과 FI 접점이 있다.",
   "area": "bank",
   "items": [],
-  "terms": []
+  "terms": [
+   "intercompany-loan"
+  ]
+ },
+ {
+  "id": "intercompany-loan",
+  "kr": "사내차입금",
+  "en": "Intercompany Loan",
+  "abbr": "",
+  "desc": "그룹 안에서 법인끼리 돈을 빌려주는 일이다. 은행 차입이 아니라 본사가 자회사에, 자회사가 본사에 빌려주는 것이다. 빌려주는 쪽(대여자)은 차변 관계사 대여금(자산) / 대변 보통예금, 빌리는 쪽(차입자)은 차변 보통예금 / 대변 관계사 차입금(부채) 전표가 잡힌다. 둘 다 거래처 회사(Trading Partner)를 달아야 연결할 때 잡힌다. 관리 방법은 TRM 대여 거래·사내 은행(In-House Cash)·Public 수기 처리로 나뉜다. 같은 회사코드 안의 본점-지점 대여는 본지점 계정으로 정리하는 별개 갈래다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "intercompany-interest",
+   "intercompany",
+   "financial-assets",
+   "treasury-management",
+   "head-office-branch-account"
+  ]
+ },
+ {
+  "id": "intercompany-interest",
+  "kr": "사내이자",
+  "en": "Intercompany Interest",
+  "abbr": "",
+  "desc": "사내차입금에 붙는 이자다. 대여자는 이자수익, 차입자는 이자비용으로 기간에 나눠 잡는다. 이자율은 이전가격(정상가격) 문제라 시장 수준인지 근거를 남겨야 한다. 연결할 때는 대여금·차입금·이자를 상계 제거한다(대여자의 채권 = 차입자의 채무). 외화 대여금은 기말 환율로 재평가한다.",
+  "area": "bank",
+  "items": [],
+  "terms": [
+   "intercompany-loan",
+   "intercompany-price",
+   "intercompany"
+  ]
+ },
+ {
+  "id": "head-office-branch-account",
+  "kr": "본지점계정",
+  "en": "Head Office-Branch Account",
+  "abbr": "",
+  "desc": "같은 회사코드 안의 본점-지점 거래를 정리하는 거울 계정이다. 본점이 지점에 운영자금을 대여하면 본점 장부에는 지점계정(받을 돈·자산), 지점 장부에는 본점계정(갚을 돈·부채)이 같은 금액으로 잡힌다. 회사 간 거래가 아니라 같은 법인 안의 사업장 간 거래라 연결 상계 제거 대상이 아니다. 지점 거래처(BP)의 본점 필드에 본점 BP번호를 매핑해 두면 지점 전표가 본점 계정으로 자동 전기되기도 한다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "intercompany-loan",
+   "company-code"
+  ]
  },
  {
   "id": "complex-posting",
