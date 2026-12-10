@@ -158,10 +158,25 @@ const GLOSSARY = [
    "clearing",
    "reconciliation-account",
    "bank-clearing-account",
-   "technical-clearing-account"
+   "technical-clearing-account",
+   "cross-company-clearing-account"
   ],
   "menus": [
    "F.13"
+  ]
+ },
+ {
+  "id": "cross-company-clearing-account",
+  "kr": "회사 간 전기 상계계정",
+  "en": "Cross-Company Clearing Account",
+  "abbr": "OBYA",
+  "desc": "한 전표가 두 회사코드에 걸치면 SAP은 회사코드마다 전표를 하나씩 만들고, 각 전표가 맞도록 회사 간 채권·채무 라인을 자동으로 넣는다. 그 라인이 잡히는 계정이 상계계정이고, 회사코드 쌍마다 OBYA에서 정한다. G/L 계정(전기키 40/50)이나 고객·구매처 계정으로 잡을 수 있다. 회사코드 쌍마다 OBYA 항목은 하나만 있다. 거래상대방은 상계 라인에 시스템이 자동으로 채운다. GR/IR 중간계정과는 다른 자리다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "intercompany",
+   "intercompany-elimination",
+   "clearing-account"
   ]
  },
  {
@@ -1213,6 +1228,50 @@ const GLOSSARY = [
   "terms": [
    "document-splitting",
    "business-area",
+   "profit-center",
+   "segment-distribution"
+  ]
+ },
+ {
+  "id": "common-profit-center",
+  "kr": "공통 손익센터",
+  "en": "Common Profit Center",
+  "abbr": "",
+  "desc": "직접 귀속이 안 되는 BS 항목이 모이는 손익센터다. 본사 현금·공통 차입금처럼 어느 부문 것인지 정할 수 없는 항목이 여기에 남는다. 기말에 배분 기준(매출액·인원수·자산 비율)으로 실제 손익센터에 나눈다. 더미 손익센터라고도 부른다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "profit-center",
+   "segment",
+   "segment-distribution"
+  ]
+ },
+ {
+  "id": "segment-distribution",
+  "kr": "세그먼트 배분",
+  "en": "Segment Distribution",
+  "abbr": "",
+  "desc": "공통 세그먼트에 남은 BS 잔액을 배분 기준으로 영업부문에 나누는 일이다. ECC New GL은 FAGLGA31(손익센터 배분)·FAGLGA32(세그먼트 배분), S/4HANA는 Universal Allocation 손익센터 컨텍스트에서 BS 계정(유형 X)을 배분할 수 있다. CO 배분(KSV1/KSU1)이나 PCA 배분 4KE5로는 BS 계정을 못 나눈다. 원가요소만 나누기 때문이다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "common-profit-center",
+   "segment",
+   "profit-center",
+   "balance-sheet-adjustment"
+  ]
+ },
+ {
+  "id": "balance-sheet-adjustment",
+  "kr": "대차대조표 조정",
+  "en": "Balance Sheet Adjustment",
+  "abbr": "",
+  "desc": "고전 PCA 루트에서 BS 잔액을 손익센터로 옮기는 절차다. 3KEH로 BS 계정을 PCA 대상으로 추가하고 F.5D로 계산, 1KEK로 이체, F.5E로 전기한 뒤 배분 사이클을 돌린다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "common-profit-center",
+   "segment-distribution",
    "profit-center"
   ]
  },
@@ -1446,7 +1505,9 @@ const GLOSSARY = [
    "cvi",
    "sub-ledger",
    "account-type",
-   "number-range"
+   "number-range",
+   "branch-account",
+   "head-office-account"
   ],
   "menus": [
    "FD01",
@@ -1677,12 +1738,40 @@ const GLOSSARY = [
   "terms": [
    "gl-account",
    "cost-center",
-   "universal-journal"
+   "universal-journal",
+   "statistical-cost-element"
   ],
   "menus": [
    "KA23",
    "KAH1",
    "F-04"
+  ]
+ },
+ {
+  "id": "statistical-cost-element",
+  "kr": "통계 원가요소",
+  "en": "Statistical Cost Element",
+  "abbr": "",
+  "desc": "대차대조표 계정(고정자산·자재)에 거는 통계용 원가요소다. FI 전표는 정상으로 쳐지고 CO 쪽에는 통계값으로만 넘어간다. 설비 취득 때 투자오더·WBS 요소에 예산을 걸어 예산 대비 실적을 보는 용도다. ECC에서는 원가요소 범주 90으로 따로 만들었고, S/4HANA PCE부터는 FS00 '계정지정기록' 체크박스로 바뀌었으며, Public 2208부터 범주 90 신규 생성이 막혔다. 이미 있는 90번 계정은 그대로 쓸 수 있다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "cost-element",
+   "bs-account-assignment"
+  ]
+ },
+ {
+  "id": "bs-account-assignment",
+  "kr": "BS 계정지정",
+  "en": "Balance Sheet Account Assignment",
+  "abbr": "",
+  "desc": "S/4HANA Universal Journal에서 시스템이 정해진 프로세스에서 BS 전표 라인에 CO 계정지정을 자동으로 붙이는 일이다. 수기로는 붙일 수 없다. EBRR(미청구수익·이연수익·선수금)·평가 프로젝트 재고·고객 프로젝트 선수금·이벤트 기반 생산 WIP이 대상이다. 붙은 계정지정은 배부·정산 대상이 아니다(ACDOCA-OBJNR이 안 채워짐). BS 계정은 프로세스 끝에서 계정지정 잔액이 0이 되어야 한다(\"Balance sheet accounts do not forget\").",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "statistical-cost-element",
+   "revenue-recognition",
+   "wbs-element"
   ]
  },
  {
@@ -1744,7 +1833,8 @@ const GLOSSARY = [
   "terms": [
    "controlling-area",
    "cost-center",
-   "document-splitting"
+   "document-splitting",
+   "common-profit-center"
   ]
  },
  {
@@ -1791,14 +1881,15 @@ const GLOSSARY = [
   "kr": "경영단위",
   "en": "Operating Concern",
   "abbr": "",
-  "desc": "수익성 분석(CO-PA)의 최상위 구조다. SAP 표준 번역으로는 영업관리영역이라고도 한다. 어떤 특성(제품·고객·지역)과 값필드(매출·원가)로 수익성을 볼지 여기서 정의한다.",
+  "desc": "수익성 분석(CO-PA)의 최상위 구조다. SAP 표준 번역으로는 영업관리영역이라고도 한다. 어떤 특성(제품·고객·지역)과 값필드(매출·원가)로 수익성을 볼지 여기서 정의한다. 하나의 경영단위에 여러 관리회계영역을 묶어 회사코드 간 합산 분석을 하고, 하나의 관리회계영역이 여러 회사코드를 품는 경우 경영단위는 하나만 쓸 수 있다.",
   "area": "co",
   "items": [
    "co-opcon"
   ],
   "terms": [
    "profitability-analysis",
-   "profit-center"
+   "profit-center",
+   "controlling-area"
   ]
  },
  {
@@ -1917,7 +2008,8 @@ const GLOSSARY = [
    "company",
    "clearing",
    "intercompany-price",
-   "intercompany-loan"
+   "intercompany-loan",
+   "cross-company-clearing-account"
   ]
  },
  {
@@ -2483,6 +2575,89 @@ const GLOSSARY = [
   "terms": [
    "co-product",
    "by-product-accounting"
+  ]
+ },
+ {
+  "id": "other-account-substitution",
+  "kr": "타계정대체",
+  "en": "Other Account Substitution",
+  "abbr": "",
+  "desc": "재고자산이 매출이 아닌 용도로 나갈 때 매출원가가 아니라 다른 계정으로 대체하는 전표다. 생산품 자가소모·자사제작 고정자산·외주생산품 선물·접대비 세 갈래가 하나의 묶음이다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "self-consumption",
+   "own-produced-fixed-asset",
+   "business-gift-supply",
+   "personal-supply"
+  ]
+ },
+ {
+  "id": "self-consumption",
+  "kr": "자가소모",
+  "en": "Self-Consumption",
+  "abbr": "",
+  "desc": "생산품을 사업용으로 내부에서 쓰는 일이다. 재고자산이 줄고 소모품비 등 비용이 느는 타계정대체다. SAP에서는 이동유형 201(코스트센터로 내부 소비)이 대표적이고, 오더면 261, 프로젝트면 221이다. 계정결정은 GBB-VBR(내부 소비), 대변은 BSX 재고계정이다. 사업용으로 쓰면 간주공급이 아니고, 임직원 개인 사용·명절선물처럼 사업과 직접 관계없이 나가면 개인적 공급으로 시가 과세다.",
+  "area": "co",
+  "items": [],
+  "terms": [
+   "other-account-substitution",
+   "personal-supply",
+   "deemed-supply"
+  ]
+ },
+ {
+  "id": "own-produced-fixed-asset",
+  "kr": "자사제작 고정자산",
+  "en": "Own-Produced Fixed Asset",
+  "abbr": "",
+  "desc": "제품을 유형자산으로 사용하는 일이다. 재고자산이 줄고 유형자산이 느는 자본화로, 취득원가는 제조원가다(K-IFRS 제1016호, 자가제작 자산의 원가는 취득한 자산과 같은 원칙). SAP 길은 두 가지다. 정산 길은 투자형 내부오더(KO01)나 투자 프로파일을 단 WBS에 원가를 모으고 KO88·CJ88 정산으로 건설중자산(AUC)에 올렸다가 완공 후 AIAB·AIBU로 본자산에 정산한다. 생산오더 자체를 자산으로 정산하는 방법도 있다(정산 규칙 수신자를 자산 FXA로). 직접 출고 길은 이동유형 241(자산으로 소비)로 제품을 바로 자산에 출고한다. 과세사업용 고정자산으로 쓰면 간주공급이 아니다.",
+  "area": "aa",
+  "items": [],
+  "terms": [
+   "other-account-substitution",
+   "deemed-supply",
+   "acquire-to-decommission"
+  ]
+ },
+ {
+  "id": "deemed-supply",
+  "kr": "자가공급",
+  "en": "Deemed Supply",
+  "abbr": "",
+  "desc": "부가가치세법 제10조 간주공급이다. 재화를 실제로 팔지 않았는데도 세법이 공급으로 보는 경우로, 네 갈래가 있다. 면세사업 전용(제10조 제1항, 과세사업용 재화를 면세사업에 전용할 때), 개인적 공급(제10조 제4항), 사업상 증여(제10조 제5항), 폐업 시 잔존재화가 그것이다. 과세표준은 시가다.",
+  "area": "tax",
+  "items": [],
+  "terms": [
+   "business-gift-supply",
+   "personal-supply",
+   "other-account-substitution"
+  ]
+ },
+ {
+  "id": "business-gift-supply",
+  "kr": "사업상 증여",
+  "en": "Business Gift Supply",
+  "abbr": "",
+  "desc": "거래처에 재화를 무상으로 증여하는 일이다. 부가가치세법 제10조 제5항 간주공급이라, 원래 판매용으로 만들어 매입세액 공제를 받은 제품이면 시가를 과세표준으로 매출세액을 신고한다. 단, 처음부터 접대 목적으로 사서 매입세액을 공제받은 거면 간주공급 매출 신고가 아니라 공제받은 세액을 되돌리는 수정신고로 정리한다. 기업업무추진비 관련 매입세액은 애초에 공제 대상이 아니다(제39조 제1항 제6호). 불특정 다수에게 광고선전 목적으로 뿌리는 판촉물·견본품은 간주공급에서 빠진다.",
+  "area": "tax",
+  "items": [],
+  "terms": [
+   "deemed-supply",
+   "other-account-substitution"
+  ]
+ },
+ {
+  "id": "personal-supply",
+  "kr": "개인적 공급",
+  "en": "Personal Supply",
+  "abbr": "",
+  "desc": "임직원에게 재화를 무상으로 제공하는 일이다. 부가가치세법 제10조 제4항 간주공급으로, 명절선물처럼 사업과 직접 관계없이 나가면 시가로 과세한다. 원칙 과세지만 시행령 제19조의2에서 경조사·설날·추석·창립기념일·생일 등 직원 복리후생 재화는 각 목별로 1인당 연간 10만원까지 재화의 공급으로 보지 않는다.",
+  "area": "tax",
+  "items": [],
+  "terms": [
+   "deemed-supply",
+   "self-consumption"
   ]
  },
  {
@@ -3145,7 +3320,24 @@ const GLOSSARY = [
   "terms": [
    "document",
    "down-payment",
-   "order-to-cash"
+   "order-to-cash",
+   "bs-account-assignment"
+  ]
+ },
+ {
+  "id": "contract-asset-liability",
+  "kr": "계약자산·계약부채",
+  "en": "Contract Asset / Contract Liability",
+  "abbr": "",
+  "desc": "수익은 인식했는데 아직 청구하지 않았으면 계약자산(미수수익), 대금은 먼저 받았는데 아직 수익으로 잡지 않았으면 계약부채(선수수익)로 잡는다. 같은 고객 계약 안에서 청구 요소별로 따로 남으면 프로젝트 헤더 단위에서 상계해 하나로 보여준다. 인식한 수익·청구액·프로젝트 손익은 그대로고, 바뀌는 건 대차대조표 표시뿐이다.",
+  "area": "gl",
+  "items": [
+   "ebrr"
+  ],
+  "terms": [
+   "revenue-recognition",
+   "bs-account-assignment",
+   "wbs-element"
   ]
  },
  {
@@ -3159,7 +3351,35 @@ const GLOSSARY = [
   "terms": [
    "intercompany",
    "consolidation-adjustment",
-   "intercompany-elimination"
+   "intercompany-elimination",
+   "cross-company-clearing-account",
+   "internal-control-financial-reporting",
+   "equity-method"
+  ]
+ },
+ {
+  "id": "internal-control-financial-reporting",
+  "kr": "내부회계관리제도",
+  "en": "Internal Control over Financial Reporting",
+  "abbr": "ICFR",
+  "desc": "재무보고의 신뢰성을 확보하기 위한 내부통제 체계다. 별도재무제표 기준에서 시작해 연결재무제표 기준으로 확대 적용하는 제도가 연결내부회계관리제도다. 그룹 차원의 평가·보고 대상 범위 선정, 모회사와 자회사의 설계·운영 평가 확대, IT 통제 강화가 특징이다. SAP GRC Process Control·Access Control이 통제 설계·운영 평가·증적 관리를 받친다.",
+  "area": "grc",
+  "items": [],
+  "terms": [
+   "consolidation"
+  ]
+ },
+ {
+  "id": "equity-method",
+  "kr": "지분법",
+  "en": "Equity Method",
+  "abbr": "",
+  "desc": "관계기업이나 공동기업에 대한 투자를 최초에 원가로 인식하고, 취득시점 이후 발생한 피투자자의 순자산 변동액 중 투자자의 몫을 해당 투자자산에 가감하여 보고하는 회계처리방법이다. 투자자의 당기순손익에는 피투자자의 당기순손익 중 투자자의 몫이, 기타포괄손익에는 피투자자의 기타포괄손익 중 투자자의 몫이 포함된다. 피투자자에게서 받은 분배액은 배당수익이 아니라 투자자산의 장부금액을 줄여준다. 기업회계기준서 제1109호 '금융상품'은 지분법 투자지분에 적용하지 않아 지분법 투자주식은 FVPL/FVOCI 평가 대상이 아니다. SAP Group Reporting에서는 연결방법 중 하나로, 전액 투자 제거를 하지 않고 지분법투자주식 한 줄로만 연결재무제표에 넣는 Equity Method (No Full Elimination)다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "consolidation",
+   "financial-assets"
   ]
  },
  {
@@ -3187,7 +3407,8 @@ const GLOSSARY = [
   "terms": [
    "intercompany",
    "consolidation-adjustment",
-   "consolidation"
+   "consolidation",
+   "cross-company-clearing-account"
   ]
  },
  {
@@ -3201,6 +3422,52 @@ const GLOSSARY = [
   "terms": [
    "consolidation-adjustment",
    "intercompany-elimination",
+   "consolidation",
+   "unrealized-profit"
+  ]
+ },
+ {
+  "id": "downstream-sale",
+  "kr": "하향판매",
+  "en": "Downstream Sale",
+  "abbr": "",
+  "desc": "지배기업이 종속기업에 파는 내부거래다. 손익은 지배기업 장부에 잡힌다. 미실현이익은 연결에서 전액 제거하고 지배기업 소유주가 전액 부담한다. 비지배지분은 안 건드린다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "upstream-sale",
+   "unrealized-profit",
+   "unrealized-profit-elimination",
+   "consolidation"
+  ]
+ },
+ {
+  "id": "upstream-sale",
+  "kr": "상향판매",
+  "en": "Upstream Sale",
+  "abbr": "",
+  "desc": "종속기업이 지배기업에 파는 내부거래다. 손익은 종속기업 장부에 잡힌다. 미실현이익은 연결에서 전액 제거하되 지배기업 소유주와 비지배주주가 지분율대로 나눠 부담한다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "downstream-sale",
+   "unrealized-profit",
+   "unrealized-profit-elimination",
+   "consolidation"
+  ]
+ },
+ {
+  "id": "unrealized-profit",
+  "kr": "미실현이익",
+  "en": "Unrealized Profit",
+  "abbr": "",
+  "desc": "내부거래로 산 자산이 기말까지 그룹 밖으로 팔리지 않고 남아 있을 때 그 자산에 포함된 내부 이익이다. 기말 재고에 남은 이전가격 금액에 판매 법인의 매출총이익률을 곱해 구한다. 제거하면 일시적차이가 생겨 이연법인세도 잡고, 다음 기에 남은 재고가 그룹 밖으로 팔리면 실현된다.",
+  "area": "xmod",
+  "items": [],
+  "terms": [
+   "downstream-sale",
+   "upstream-sale",
+   "unrealized-profit-elimination",
    "consolidation"
   ]
  },
@@ -4126,7 +4393,8 @@ const GLOSSARY = [
   "area": "bank",
   "items": [],
   "terms": [
-   "intercompany-loan"
+   "intercompany-loan",
+   "equity-method"
   ]
  },
  {
@@ -4164,12 +4432,42 @@ const GLOSSARY = [
   "kr": "본지점계정",
   "en": "Head Office-Branch Account",
   "abbr": "",
-  "desc": "같은 회사코드 안의 본점-지점 거래를 정리하는 거울 계정이다. 본점이 지점에 운영자금을 대여하면 본점 장부에는 지점계정(받을 돈·자산), 지점 장부에는 본점계정(갚을 돈·부채)이 같은 금액으로 잡힌다. 회사 간 거래가 아니라 같은 법인 안의 사업장 간 거래라 연결 상계 제거 대상이 아니다. 지점 거래처(BP)의 본점 필드에 본점 BP번호를 매핑해 두면 지점 전표가 본점 계정으로 자동 전기되기도 한다.",
+  "desc": "같은 회사코드 안의 본점-지점 거래를 정리하는 거울 계정이다. 본점이 지점에 운영자금을 대여하면 본점 장부에는 지점계정(받을 돈·자산), 지점 장부에는 본점계정(갚을 돈·부채)이 같은 금액으로 잡힌다. 회사 간 거래가 아니라 같은 법인 안의 사업장 간 거래라 연결 상계 제거 대상이 아니다. 지점 거래처(BP)의 본점 필드에 본점 BP번호를 매핑해 두면 지점 전표가 본점 계정으로 자동 전기되기도 한다. 거래처 마스터의 지점계정·본점계정과는 다른 갈래다.",
   "area": "gl",
   "items": [],
   "terms": [
    "intercompany-loan",
-   "company-code"
+   "company-code",
+   "branch-account",
+   "head-office-account"
+  ]
+ },
+ {
+  "id": "branch-account",
+  "kr": "지점계정",
+  "en": "Branch Account",
+  "abbr": "",
+  "desc": "거래처 마스터(BP)에서 본점계정에 연결된 지점의 계정이다. 지점계정으로 입력한 구매요청서·배달증명서·송장이 본점 계정으로 전기된다. 물건 받는 곳은 지점, 돈 받는·내는 곳은 본점이다. 모든 지점계정은 반드시 본점계정에 연결돼야 하고, 둘 다 같은 회사코드여야 한다. G/L 거울 계정인 본지점계정과는 다른 갈래다.",
+  "area": "ap",
+  "items": [],
+  "terms": [
+   "head-office-account",
+   "head-office-branch-account",
+   "business-partner"
+  ]
+ },
+ {
+  "id": "head-office-account",
+  "kr": "본점계정",
+  "en": "Head Office Account",
+  "abbr": "",
+  "desc": "거래처 마스터(BP)에서 지점계정들을 거느리는 본점의 계정이다. 돈은 본점 계정에서 나가고, 지점계정으로 입력한 문서도 본점 계정으로 전기된다. 본점 계정 조회 시 sort key 004로 지점별 정렬이 된다. G/L 거울 계정인 본지점계정과는 다른 갈래다.",
+  "area": "ap",
+  "items": [],
+  "terms": [
+   "branch-account",
+   "head-office-branch-account",
+   "business-partner"
   ]
  },
  {
