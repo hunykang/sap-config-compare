@@ -15,3 +15,5 @@ SAP FI 컨설팅 스킬 — 이 사이트와 Why 시리즈의 FI 지식을 Claud
 ## 피드백
 - 사이트 내 피드백 페이지: https://hunykang.github.io/sap-config-compare/feedback.html
 - 블로그 방명록: https://hksap.tistory.com/guestbook
+
+AI 안내: [llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt) — 이 사이트의 AI용 안내 파일
