@@ -8,7 +8,10 @@
 - [비교표](https://hunykang.github.io/sap-config-compare/compare.html): 117개 설정 항목의 ECC / PCE / Public 경로 비교표. FI(재무회계) 중심, CO(관리회계) 22개 항목 포함.
 - [지식그래프](https://hunykang.github.io/sap-config-compare/graph.html): 설정·용어·개념·마스터·테이블·앱 노드 간 관계를 보여주는 인터랙티브 그래프.
 - [용어집](https://hunykang.github.io/sap-config-compare/glossary.html): SAP FI/CO 실무 용어 해설 (예: Trading Partner, GR/IR, 경영 단위(Operating Concern)).
+- [UserMenu(SE43)](https://hunykang.github.io/sap-config-compare/usermenu.html): PCE T-code와 S/4HANA Public 앱(App ID·이름) 매핑표. SE43 유저메뉴 레벨 기준으로 SAP 표준 T-code와 대응 Public 앱, Scope Item을 정리했다.
 - [Table(CDS View)](https://hunykang.github.io/sap-config-compare/table.html): FI·CO·SD·MM·PP·PS 주요 테이블과 S/4HANA CDS 뷰 매핑. Cloud Development / Key User App 사용 가능 여부 표시, 모듈별 펼치기·검색 지원.
+- [프로세스(SAP Mega 프로세스 맵)](https://hunykang.github.io/sap-config-compare/process.html): 계획→구매→생산→판매→입출금→결산 흐름 위에 P2P·O2C·R2R·A2R·TR 메가 프로세스를 펼친 지도. FI 전표가 발생하는 지점, Model Company 위치, T-code를 한 화면에서 확인한다.
+- [외부 연계](https://hunykang.github.io/sap-config-compare/integrations.html): SAP FI와 자주 연결되는 외부 시스템(e-Accounting, e-HR, 전자결재, 전자세금계산서, 부가세·원천세 신고)을 프로세스 지도에 녹여 설명한다. 각 연계가 어느 노드에서 FI 전표와 만나는지, 무엇을 주의해야 하는지 정리했다.
 - [현장 스케치](https://hunykang.github.io/sap-config-compare/sketch.html): 프로젝트 현장의 실제 이슈와 해결 과정을 기록한 실무 노트 모음.
 - [Auto-posting](https://hunykang.github.io/sap-config-compare/autoposting.html): MM-FI 자동계정결정(OBYC) 트랜잭션 키 40종의 설명·회계분개 레퍼런스. 검색·카테고리 필터 지원.
 - [업데이트](https://hunykang.github.io/sap-config-compare/updates.html): 사이트 변경 이력과 기여자 명단.
@@ -22,6 +25,16 @@
 - FI 주요 영역: Business Partner(BP), 전표유형(Document Type), ACDOCA(Universal Journal), 자동지급(F110), 자산 연마감, GR/IR(입고/송장접수), 회사(Company, Trading Partner 포함)
 - CO 영역: 경영 단위(Operating Concern) 등 22개 항목
 - 클린코어(Clean Core) 관점의 Public Cloud 제약과 대체 방안
+
+## 관련 책·스킬·블로그
+
+- [1권 『S/4HANA FI Configuring Guide — why?』](https://wikidocs.net/book/21587): 설정값 뒤의 '왜?'를 따라가는 FI 컨피그 해설.
+- [2권 『S/4HANA FI Usermenu Guide — why?』](https://wikidocs.net/book/21803): 매일 여는 화면(T-code·앱) 뒤의 '왜?'를 따라가는 유저메뉴 해설.
+- [3권 『SAP FI Project 일지 - 트러블슈팅 가이드』](https://wikidocs.net/book/22102): 현장에서 터진 일과 해결 과정을 일지로 엮은 트러블슈팅 기록.
+- [4권 『S/4HANA FI Process Guide — why?』](https://wikidocs.net/book/22335): 프로세스 뒤의 '왜?'를 따라가는 FI 프로세스 해설.
+- [테크트리 『SAP FI 컨설턴트 테크트리 가이드』](https://wikidocs.net/book/21667): FI 컨설턴트로 들어가는 길.
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): 이 사이트와 Why 시리즈의 FI 지식을 Claude·GPT가 읽는 형태로 묶은 공개 스킬 (MIT).
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그.
 
 ## 사이트 정보
 
