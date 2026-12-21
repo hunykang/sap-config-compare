@@ -291,8 +291,8 @@ const PROCESS_NODES = [
   // ---- 필수: AA 이동·매각·폐기 분리, FI 본체 결산 보강 ----
   { id: "assettransfer", lane: "a2r", step: 2, name: "자산이동", en: "Asset Transfer", main: true, posting: "자산 / 자산",
     desc: "ABUMN은 동일 회사코드 내 자산이동입니다. 사업영역·자산 간 이동도 포함되며, MC 고정자산 1.5.3 변동관리에 해당합니다.",
-    subs: ["동일 회사코드 내 이동", "자산 간 이동", "사업영역 간 이동"],
-    subFi: {"동일 회사코드 내 이동": "FI: 자산 / 자산 이동 전표 (동일 회사코드 내).", "자산 간 이동": "FI: 자산 간 이동 전표.", "사업영역 간 이동": "FI: 사업영역 간 이동 전표."},
+    subs: ["동일 회사코드 내 이동", "자산 간 이동", "사업영역 간 이동", "자산이동 앱 F9302 (2608)"],
+    subFi: {"동일 회사코드 내 이동": "FI: 자산 / 자산 이동 전표 (동일 회사코드 내).", "자산 간 이동": "FI: 자산 간 이동 전표.", "사업영역 간 이동": "FI: 사업영역 간 이동 전표.", "자산이동 앱 F9302 (2608)": "FI: Public 2608부터 Post Asset Transfer(F9302)가 회사코드 내 이동 앱(ABUML)의 후속 앱으로 나왔고, 보내는 자산과 받는 자산의 거래 항목 구분이 더 또렷해진다. 이동 이력을 볼 때도 어느 앱으로 전기했는지부터 확인한다."},
     tcodes: ["ABUMN"], cbo: false, mc: 2, mcNote: "MC 추적표 1.5.3 변동관리",
     config: ["aa-deparea"], terms: ["asset-class"], tables: ["ANLA"], why4: "https://wikidocs.net/499889" },
   { id: "assetsale", lane: "a2r", step: 5, name: "자산 매각", en: "Asset Sale", main: true, posting: "은행·매출채권 / 자산 · 처분손익",
