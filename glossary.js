@@ -2223,7 +2223,7 @@ const GLOSSARY = [
   "kr": "마스터데이터 관리",
   "en": "Master Data Management",
   "abbr": "MDM",
-  "desc": "계정·자재·거래처처럼 여러 업무에서 함께 쓰는 기준 정보를 하나로 모아 관리하는 활동. 기준 정보가 틀어지면 전표부터 결산까지 다 틀어지므로 처음 만들 때부터 표준을 정해 관리한다.",
+  "desc": "계정·자재·거래처처럼 여러 업무에서 함께 쓰는 기준 정보를 하나로 모아 관리하는 활동. 기준 정보가 틀어지면 전표부터 결산까지 다 틀어지므로 처음 만들 때부터 표준을 정해 관리한다. SAP 제품으로는 SAP Master Data Governance(MDG)가 주력이고, 옛 SAP NetWeaver MDM은 20X0년 말 주류 유지보수가 끝나 구세대 제품이다. BTP 기반 MDG cloud edition도 단종 수순이라, 신규 설계는 S/4HANA 안의 MDG를 기준으로 본다.",
   "area": "org",
   "items": [],
   "terms": [
