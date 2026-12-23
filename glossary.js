@@ -4580,5 +4580,18 @@ const GLOSSARY = [
    "clearing-account",
    "bank-clearing-account"
   ]
+ },
+ {
+  "id": "fair-value",
+  "kr": "공정가치",
+  "en": "Fair Value",
+  "abbr": "",
+  "desc": "측정일에 시장참여자 사이의 정상거래에서 자산을 매도할 때 받거나 부채를 이전할 때 지급하게 될 가격(유출가격)이다. 기업이 보유하려는 의도가 아니라 시장참여자가 가격을 정할 때 쓸 가정을 쓴다. 투자부동산 공정가치모형, 금융자산 FVOCI·FVPL, 자산손상의 회수가능액에서 같은 말을 쓰지만, 어느 기준서가 공정가치로 재라고 하는지는 항목마다 다르다.",
+  "area": "gl",
+  "items": [],
+  "terms": [
+   "financial-assets",
+   "contract-asset-liability"
+  ]
  }
 ];
