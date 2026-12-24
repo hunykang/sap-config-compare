@@ -4593,5 +4593,21 @@ const GLOSSARY = [
    "financial-assets",
    "contract-asset-liability"
   ]
+ },
+ {
+  "id": "provision",
+  "kr": "충당부채",
+  "en": "Provision",
+  "abbr": "",
+  "desc": "지출 시기와 금액이 불확실한 의무를 미리 부채로 잡는 것이다. 과거사건으로 현재의무가 있고, 자원 유출 가능성이 높으며, 금액을 신뢰성 있게 추정할 수 있을 때만 인식한다(기업회계기준서 제1037호). 복구충당부채·퇴직급여충당금·리베이트 충당이 그 예다. 추정 금액은 보고기간 말마다 다시 검토해야 해서, 결산 때 대사표로 따로 챙긴다. 가능성이 낮거나 추정할 수 없으면 부채로 잡지 않고 우발부채로 공시만 한다.",
+  "area": "gl",
+  "items": [
+   "close",
+   "payroll"
+  ],
+  "terms": [
+   "accrual-engine",
+   "contract-asset-liability"
+  ]
  }
 ];
