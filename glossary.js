@@ -476,7 +476,6 @@ const GLOSSARY = [
    "special-purpose-ledger"
   ],
   "menus": [
-   "FINSC_LEDGER",
    "FAGL_FCV",
    "FAGLL03"
   ]
