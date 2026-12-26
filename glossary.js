@@ -4634,6 +4634,73 @@ const GLOSSARY = [
   "terms": [
    "intangible-asset",
    "fair-value"
+  ] },
+ {
+  "id": "ai-driven",
+  "kr": "AI-Driven 구축",
+  "en": "AI-Driven Implementation",
+  "abbr": "",
+  "desc": "AI-Driven 구축은 spec 설계부터 구현·테스트까지를 AI와 함께 진행하는 구축 방식이다. 컨설턴트가 업무 규칙과 승인 경계를 정하고, AI는 spec 초안·코드·테스트 케이스·대사 검증을 맡아 한 사람이 설계에서 테스트까지 이어서 본다. 표준 밖 개발은 side-by-side로 빼서 클린코어를 지키고, 운영 반영·전기·지급·신고 제출은 담당자 승인 뒤에 한다.",
+  "area": "etc",
+  "items": [
+   "journal",
+   "close"
+  ],
+  "terms": [
+   "ai-native",
+   "approval-boundary",
+   "joule"
+  ]
+ },
+ {
+  "id": "ai-native",
+  "kr": "AI-Native 업무",
+  "en": "AI-Native Process",
+  "abbr": "",
+  "desc": "AI-Native 업무는 표준 에이전트와 Joule이 업무 흐름 안에 들어와 제안까지 만들어 주는 형태다. 전표 제안, 미결항목 청산 제안, 발생조정 제안처럼 AI가 초안을 준비하고 담당자는 검토·승인·전기하는 자리로 옮겨간다. 제안이 바로 전기되는 것은 아니며, 스콥 아이템 활성화와 권한, 릴리스별 제공 범위를 먼저 확인한다.",
+  "area": "etc",
+  "items": [
+   "journal",
+   "coll",
+   "close"
+  ],
+  "terms": [
+   "ai-driven",
+   "approval-boundary",
+   "joule"
+  ]
+ },
+ {
+  "id": "approval-boundary",
+  "kr": "승인 경계",
+  "en": "Approval Boundary",
+  "abbr": "",
+  "desc": "승인 경계는 AI가 맡을 수 있는 일과 담당자가 승인해야 하는 일을 가르는 선이다. AI는 준비·제안·검증까지 맡고, 전기·지급·신고 제출·운영 반영처럼 장부와 돈이 움직이는 확정은 담당자가 승인한다. 경계는 기술이 아니라 승인에서 갈리며, 자동화 범위를 넓힐수록 어디서 멈추고 누가 승인하는지를 먼저 정해야 한다.",
+  "area": "etc",
+  "items": [
+   "approve",
+   "pay"
+  ],
+  "terms": [
+   "ai-driven",
+   "ai-native"
+  ]
+ },
+ {
+  "id": "joule",
+  "kr": "Joule",
+  "en": "SAP Joule",
+  "abbr": "",
+  "desc": "Joule은 SAP 업무 화면 안에서 대화로 조회하고 에이전트 제안을 받는 AI 도우미다. Journal Entry Agent의 전표 제안, Accounting Accruals Agent의 발생조정 제안, 미결항목 청산 제안이 Joule 안에서 시작된다. 제안은 Manage 앱에서 담당자가 검토한 뒤 전기하며, 사용하려면 Joule 연동과 스콥 아이템 활성화, 비즈니스 카탈로그 권한이 전제된다.",
+  "area": "etc",
+  "items": [
+   "journal",
+   "close",
+   "coll"
+  ],
+  "terms": [
+   "ai-native",
+   "approval-boundary"
   ]
  }
 ];
