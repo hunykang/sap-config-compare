@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>용어집 | SAP Config 비교 가이드</title>
-<meta name="description" content="SAP FI 설정에서 자주 만나는 용어 95개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
+<meta name="description" content="SAP FI 설정에서 자주 만나는 용어 283개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
 <link rel="canonical" href="https://hunykang.github.io/sap-config-compare/glossary.html">
 <meta name="keywords" content="SAP 용어집, FI 용어, CO 용어, S/4HANA 용어, SAP glossary, FI CO terminology">
 <meta property="og:title" content="용어집 | SAP Config 비교 가이드">
-<meta property="og:description" content="SAP FI 설정에서 자주 만나는 용어 95개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
+<meta property="og:description" content="SAP FI 설정에서 자주 만나는 용어 283개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hunykang.github.io/sap-config-compare/glossary.html">
 <meta property="og:site_name" content="SAP Config 비교 가이드">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="용어집 | SAP Config 비교 가이드">
-<meta name="twitter:description" content="SAP FI 설정에서 자주 만나는 용어 95개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
+<meta name="twitter:description" content="SAP FI 설정에서 자주 만나는 용어 283개를 S/4HANA 기준으로 쉽게 정리했습니다. 비교표 항목과 서로 연결됩니다.">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9919904969420259" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="style.css?v=20261020c">
@@ -89,9 +89,9 @@
   </div>
 </footer>
 
-<script src="glossary.js?v=20261226b"></script>
-<script src="data.js?v=20261111a"></script>
-<script src="sketch.js?v=20261026c"></script>
+<script src="glossary.js?v=20261226c"></script>
+<script src="data.js?v=20261226c"></script>
+<script src="sketch.js?v=20261226c"></script>
 <script>
 const qInput = document.getElementById('gq');
 const list = document.getElementById('glist');
@@ -113,6 +113,8 @@ chipsBox.addEventListener('click', ev => {
   render();
 });
 const itemName = id => { const e = (typeof GUIDE_DATA !== 'undefined') ? GUIDE_DATA.find(x => x.id === id) : null; return e ? e.item : id; };
+const PROC_NAMES = { journal:'일반전표·경비 처리', close:'월결산', coll:'입금·반제', approve:'전표 승인', pay:'지급', prodcost:'제조원가결산', ebrr:'이벤트 기반 수익인식', payroll:'인건비·퇴직급여' };
+const itemChip = id => PROC_NAMES[id] ? `<a href="process.html#p-${id}">${esc(PROC_NAMES[id])}</a>` : itemChip(id);
 // 현장 스케치 역인덱스: 용어 id -> 스케치 목록
 const SKETCH_BY_TERM = {};
 if (typeof SKETCHES !== 'undefined') SKETCHES.forEach(s => (s.terms || []).forEach(id => {
