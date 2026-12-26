@@ -1020,7 +1020,7 @@ const TABLE_ROWS = [
    "invoice-verification"
   ],
   "items": [
-   "close-grir"
+   "xmod-griradj"
   ],
   "menus": [
    "MB5S",
