@@ -443,7 +443,7 @@ const AUTOPOSTINGS = [
     '평가 안 되는 입고(Non-valuated GR)로 설정했다면 입고 시 FI 전표가 생기지 않는다. 대신 MIRO 시점에 "차변 비용 / 대변 벤더"로 바로 전기된다.',
     '자산 PO(A)는 KBS 라인의 계정이 자산클래스에 연결된 자산 취득계정(AO90)으로 결정되며, 입고 시 자산 취득으로 전기된다.',
     '확인 방법: MIGO 전표 → FI 전표 → 환경 → 거래키 표시, 또는 BSEG의 KTOSL 필드에서 KBS를 확인할 수 있다.',
-    '아래 분개 예시는 사무용품 10개(단가 1,000원), 계정지정범주 K, 코스트센터 CC1000, 소모품비 53100000인 경우이다.'
+    '아래 분개 예시는 사무용품 10개(단가 1,000원), 계정지정범주 K, 코스트센터와 소모품비 계정을 지정한 경우이다.'
   ],
   entries: [
     { t: '입고 (MIGO, 이동유형 101)', dr: ['소모품비(KBS) 10,000'], cr: ['GR/IR 정산(WRX) 10,000'] },
@@ -738,7 +738,7 @@ const AUTOPOST_LINKS = {
   frn:  { terms: ['obyc'], sk: [] },
   'gbb-aua': { terms: ['obyc'], sk: ['sk-autoposting-456', 'sk-mvtype-obyc-514'] },
   'gbb-auf': { terms: ['obyc'], sk: ['sk-autoposting-456'] },
-  'gbb-aui': { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
+  'gbb-aui': { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
   'gbb-bsa': { terms: ['obyc'], sk: ['sk-mvtype-obyc-514'] },
   'gbb-inv': { terms: ['obyc'], sk: [] },
   'gbb-vax': { terms: ['obyc'], sk: ['sk-blog-11'] },
@@ -754,22 +754,22 @@ const AUTOPOST_LINKS = {
   kbs:  { terms: ['obyc', 'gr-ir', 'invoice-verification'], sk: [] },
   kdm:  { terms: ['obyc', 'gr-ir', 'material-ledger'], sk: [] },
   kdr:  { terms: ['obyc'], sk: [] },
-  kdv:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
+  kdv:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
   kon:  { terms: ['obyc'], sk: ['sk-autoposting-456'] },
   ktr:  { terms: ['obyc'], sk: [] },
   prd:  { terms: ['obyc'], sk: ['sk-autoposting-456'] },
-  ppk:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  prl:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  pra:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  prc:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  prg:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  prm:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  pry:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  prv:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
+  ppk:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  prl:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  pra:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  prc:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  prg:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  prm:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  pry:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  prv:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
   umb:  { terms: ['obyc'], sk: [] },
   wrx:  { terms: ['obyc', 'gr-ir', 'invoice-verification'], sk: ['sk-blog-05', 'sk-grir-settle-461'] },
-  wpa:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] },
-  wpm:  { terms: ['obyc', 'material-ledger'], sk: ['sk-material-ledger-act', 'sk-ml-table'] }
+  wpa:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] },
+  wpm:  { terms: ['obyc', 'material-ledger'], sk: ['sk-ml-table'] }
 };
 /* 관련 대상 이름표 */
 const AUTOPOST_NAMES = {
