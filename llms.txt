@@ -32,6 +32,7 @@
 - [2권 『S/4HANA FI Usermenu Guide — why?』](https://wikidocs.net/book/21803): 매일 여는 화면(T-code·앱) 뒤의 '왜?'를 따라가는 유저메뉴 해설.
 - [3권 『SAP FI Project 일지 - 트러블슈팅 가이드』](https://wikidocs.net/book/22102): 현장에서 터진 일과 해결 과정을 일지로 엮은 트러블슈팅 기록.
 - [4권 『S/4HANA FI Process Guide — why?』](https://wikidocs.net/book/22335): 프로세스 뒤의 '왜?'를 따라가는 FI 프로세스 해설.
+- [5권 『S/4HANA FI ZCBO Guide - Why?』](https://wikidocs.net/book/22774): 표준 밖 요구를 CBO·인터페이스로 푸는 AI-Driven ZCBO 가이드.
 - [테크트리 『SAP FI 컨설턴트 테크트리 가이드』](https://wikidocs.net/book/21667): FI 컨설턴트로 들어가는 길.
 - [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): 이 사이트와 Why 시리즈의 FI 지식을 Claude·GPT가 읽는 형태로 묶은 공개 스킬 (MIT).
 - [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그.
