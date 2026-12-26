@@ -139,7 +139,7 @@
         }
         if (L[0] === "L3") {
           h += '<div class="pnote">T-code가 어느 업무 절차에서 쓰이는지 배치한 지도입니다. 칩을 누르면 UserMenu 페이지의 해당 코드 설명으로 이동합니다.</div>';
-          h += gridHTML(function (lane, step) { return nodesAt(lane, step).filter(function (n) { return n.tcodes.length; }).map(function (n) { return '<div class="cellmini">' + esc(n.name) + '</div><div class="tchips">' + n.tcodes.map(function (t) { return '<a class="tchip" href="usermenu.html#' + tcodeAnchor(t) + '">' + esc(t) + "</a>"; }).join("") + "</div>"; }).join(""); });
+          h += gridHTML(function (lane, step) { return nodesAt(lane, step).filter(function (n) { return n.tcodes.length; }).map(function (n) { return '<div class="cellmini">' + esc(n.name) + '</div><div class="tchips">' + n.tcodes.map(function (t) { var l = tcodeLink(t); return '<a class="tchip" href="' + l.href + '"' + (l.ext ? ' target="_blank" rel="noopener" title="구글 검색으로 열기"' : '') + '>' + esc(t) + "</a>"; }).join("") + "</div>"; }).join(""); });
         }
         if (L[0] === "L4") {
           h += '<div class="pnote">현장 스케치 카드가 연결된 프로세스만 표시합니다. 카드를 누르면 해당 현장 스케치로 이동합니다.</div>';
