@@ -8,7 +8,9 @@ SAP R/3, ECC, S/4HANA PCE, PUBLIC 버전별로 매번 위치 찾기가 어려워
 베타버전이니 피드백 해주시면 업데이트 및 기여자 코멘트에 반영하겠습니다.
 감사합니다.
 
-why 시리즈 4권 『S/4HANA FI Process Guide — why?』가 위키독스에 공개됐다: https://wikidocs.net/book/22335
+why 시리즈 4권 『S/4HANA FI Process Guide - Why?』가 위키독스에 공개됐다: https://wikidocs.net/book/22335
+
+why 시리즈 5권 『S/4HANA FI ZCBO Guide - Why?』(AI-Driven ZSAP CBO 가이드)가 위키독스에 공개됐다: https://wikidocs.net/book/22774
 
 SAP FI 컨설팅 스킬 — 이 사이트와 Why 시리즈의 FI 지식을 Claude·GPT가 읽는 형태로 묶은 공개 스킬 (MIT): https://github.com/hunykang/sap-fi-consulting-skill
 
