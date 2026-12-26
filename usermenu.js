@@ -2327,7 +2327,7 @@ const USERMENU_DATA = [
    "scopes": [
     "J59"
    ],
-   "note": "어음 스코프 활성화·국가별 가용성 확인 필요 · Scope Item 유사 매핑 (신뢰도 하)",
+   "note": "어음 스콥 활성화·국가별 가용성 확인 필요 · Scope Item 유사 매핑 (신뢰도 하)",
    "webgui": true
   },
   "n": 76,
@@ -2380,7 +2380,7 @@ const USERMENU_DATA = [
     "4HG",
     "1I5"
    ],
-   "note": "별도 라이선스(BTP 솔루션). 구 스코프 2V8은 표준에서 폐기, 연동 스코프 4HG"
+   "note": "별도 라이선스(BTP 솔루션). 구 스콥 2V8은 표준에서 폐기, 연동 스콥 4HG"
   },
   "n": 78,
   "tcodes": [
