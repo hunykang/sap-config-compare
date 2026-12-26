@@ -371,7 +371,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "월말에 GR/IR 잔액을 정리 전표로 자동 전기하는 실행",
-   "href": "usermenu.html#u-F.19"
+   "href": "usermenu.html#u-F-19"
   }
  },
  {
@@ -381,7 +381,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "같은 상대·금액끼리 자동 반제해 미결을 정리",
-   "href": "usermenu.html#u-F.13"
+   "href": "usermenu.html#u-F-13"
   }
  },
  {
@@ -391,7 +391,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "재무제표 버전 기준으로 재무상태표와 손익계산서를 뽑는 실행 화면",
-   "href": "usermenu.html#u-F.01"
+   "href": "usermenu.html#u-F-01"
   }
  },
  {
@@ -411,7 +411,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "자산 회계연도를 열고 닫고, 잘못 닫은 연도를 되돌리는 결산 관리",
-   "href": "usermenu.html#u-AJAB"
+   "href": "usermenu.html#u-AJRW"
   }
  },
  {
@@ -481,7 +481,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "모든 수기 전표의 기본이 되는 G/L 전기 화면",
-   "href": "usermenu.html#u-FB50"
+   "href": "usermenu.html#u-F-02"
   }
  },
  {
@@ -511,7 +511,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "PO 없는 수기 매입송장을 입력하는 곳",
-   "href": "usermenu.html#u-FB60"
+   "href": "usermenu.html#u-F-43"
   }
  },
  {
@@ -521,7 +521,7 @@ function initGraph(canvasId, opts) {
   "ref": {
    "kind": "app",
    "desc": "SD를 거치지 않는 수기 매출송장을 발행하는 곳",
-   "href": "usermenu.html#u-FB70"
+   "href": "usermenu.html#u-F-22"
   }
  },
  {
