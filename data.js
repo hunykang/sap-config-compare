@@ -636,7 +636,6 @@ const GUIDE_DATA = [
    "전표"
   ],
   "related": [
-   "close-autoclear"
   ],
   "eccSame": true
  },
@@ -1624,8 +1623,7 @@ const GUIDE_DATA = [
   "related": [
    "co-order",
    "co-area",
-   "co-auc-settle",
-   "co-close"
+   "co-auc-settle"
   ],
   "eccSame": true
  },
@@ -1645,8 +1643,7 @@ const GUIDE_DATA = [
   "related": [
    "co-ccenter",
    "co-skf",
-   "co-repost",
-   "close-jobs"
+   "co-repost"
   ],
   "eccSame": true
  },
@@ -1687,8 +1684,7 @@ const GUIDE_DATA = [
   ],
   "related": [
    "co-ccenter",
-   "co-alloc",
-   "close-jobs"
+   "co-alloc"
   ],
   "eccSame": true
  },
@@ -1752,7 +1748,6 @@ const GUIDE_DATA = [
   "related": [
    "co-costvar",
    "xmod-obyc",
-   "co-close",
    "co-area"
   ],
   "eccSame": true
@@ -1856,7 +1851,6 @@ const GUIDE_DATA = [
    "결산"
   ],
   "related": [
-   "close-jobs"
   ],
   "eccSame": false
  },
