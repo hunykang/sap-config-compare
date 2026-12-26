@@ -120,7 +120,7 @@ const SKETCHES = [
     source: "blog",
     url: "https://hksap.tistory.com/727",
     comment: "MIRO로 송장을 처리할 때 FI 전표가 분할되는 케이스. MM과 FI 경계에서 생기는 이슈라 양쪽 지식이 함께 필요하다.",
-    configs: ["close-grir", "gl-docsplit"],
+    configs: ["xmod-griradj", "gl-docsplit"],
     terms: ["document-splitting", "invoice-verification"],
   },
   {
@@ -277,7 +277,7 @@ const SKETCHES = [
     source: "blog",
     url: "https://hksap.tistory.com/834",
     comment: "결산 때마다 나오는 GR/IR 미착·미지급비용 대체를 F.19로 처리하는 방법 정리. T-Code를 잊기 쉬워 메모해 둔 실무 치트시트다.",
-    configs: ["close-grir"],
+    configs: ["xmod-griradj"],
     terms: ["gr-ir"],
   },
   {
@@ -1011,7 +1011,7 @@ const SKETCHES = [
     source: "blog",
     url: "https://hksap.tistory.com/461",
     comment: "GR/IR 정산 때 MB5S로 입고·송장 미결 내역을 수량·금액별로 확인하는 방법을 정리한 글이다. 월말에 잔액이 남지 않도록 관리하는 실무 팁이 담겼다.",
-    configs: ["close-grir"],
+    configs: ["xmod-griradj"],
     terms: ["gr-ir"],
   },  {
     id: "sk-cds-inv-723",
