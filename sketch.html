@@ -19,9 +19,9 @@
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9919904969420259" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="style.css?v=20261020c">
-<script src="data.js?v=20261111a"></script>
-<script src="glossary.js?v=20261226b"></script>
-<script src="sketch.js?v=20261026c"></script>
+<script src="data.js?v=20261226c"></script>
+<script src="glossary.js?v=20261226c"></script>
+<script src="sketch.js?v=20261226c"></script>
 <style>
 .sketch-card { border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 14px 16px; margin: 10px 0; }
 .sketch-card h4 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
@@ -115,7 +115,7 @@
       `<div class="area-items">${byCat[cat].map(card).join('')}</div></div>`
     ).join('') +
     `<div class="note" style="margin-top:28px">이 목록은 계속 엮어 나갑니다. 비교 가이드 항목과 연결되는 글을 추가 중입니다.</div>` +
-    `<div class="note" style="margin-top:12px">스케치에서 시작한 기록을 책으로 엮고 있습니다.<br>· <a href="https://wikidocs.net/book/21587" target="_blank" rel="noopener">『S/4HANA FI Configuring Guide — why?』</a> — 설정값 뒤의 '왜?'를 따라가는 FI 컨피그 해설<br>· <a href="https://wikidocs.net/book/21803" target="_blank" rel="noopener">『S/4HANA FI Usermenu Guide — why?』</a> — 매일 여는 화면(T-code·앱) 뒤의 '왜?'를 따라가는 유저메뉴 해설<br>· <a href="https://wikidocs.net/book/22102" target="_blank" rel="noopener">『SAP FI Project 일지 - 트러블슈팅 가이드』</a> — 현장에서 터진 일과 해결 과정을 일지로 엮은 트러블슈팅 기록<br>· <a href="https://wikidocs.net/book/21667" target="_blank" rel="noopener">『SAP FI 컨설턴트 테크트리 가이드』</a> — FI 컨설턴트로 들어가는 길<br>· <a href="https://wikidocs.net/book/22335" target="_blank" rel="noopener">『S/4HANA FI Process Guide — why?』</a> — 프로세스 뒤의 '왜?'를 따라가는 FI 프로세스 해설</div>`;
+    `<div class="note" style="margin-top:12px">스케치에서 시작한 기록을 책으로 엮고 있습니다.<br>· <a href="https://wikidocs.net/book/21587" target="_blank" rel="noopener">『S/4HANA FI Configuring Guide - Why?』</a> — 설정값 뒤의 '왜?'를 따라가는 FI 컨피그 해설<br>· <a href="https://wikidocs.net/book/21803" target="_blank" rel="noopener">『S/4HANA FI Usermenu Guide - Why?』</a> — 매일 여는 화면(T-code·앱) 뒤의 '왜?'를 따라가는 유저메뉴 해설<br>· <a href="https://wikidocs.net/book/22102" target="_blank" rel="noopener">『SAP FI Project 일지 - 트러블슈팅 가이드』</a> — 현장에서 터진 일과 해결 과정을 일지로 엮은 트러블슈팅 기록<br>· <a href="https://wikidocs.net/book/21667" target="_blank" rel="noopener">『SAP FI 컨설턴트 테크트리 가이드』</a> — FI 컨설턴트로 들어가는 길<br>· <a href="https://wikidocs.net/book/22335" target="_blank" rel="noopener">『S/4HANA FI Process Guide - Why?』</a> — 프로세스 뒤의 '왜?'를 따라가는 FI 프로세스 해설<br>· <a href="https://wikidocs.net/book/22774" target="_blank" rel="noopener">『S/4HANA FI ZCBO Guide - Why?』</a> — 표준 밖 요구를 CBO·인터페이스로 푸는 AI-Driven ZCBO 해설</div>`;
     sectionsEl.addEventListener('click', ev => {
       const head = ev.target.closest('.area-head');
       if (head) head.closest('.area-group').classList.toggle('open');
