@@ -4635,6 +4635,22 @@ const GLOSSARY = [
    "fair-value"
   ] },
  {
+  "id": "expected-credit-loss",
+  "kr": "기대신용손실",
+  "en": "Expected Credit Loss",
+  "abbr": "ECL",
+  "desc": "아직 못 받게 된 돈이 아니라, 앞으로 생길 신용손실을 미리 잡는 금액이다. 한국에서는 기업회계기준서 제1109호 '금융상품'에 따라 손실충당금으로 인식하는데, 신용위험이 유의적으로 늘지 않았으면 12개월 기대신용손실을, 늘었으면 전체기간 기대신용손실을 잡는다. 유의적인 금융요소가 없는 매출채권은 항상 전체기간 기대신용손실로 측정한다. 결산 대손설정은 채권을 지우는 일이 아니라 이 충당금을 다시 재는 일이라, 독촉·반제와는 다른 자리에서 판단한다.",
+  "area": "ar",
+  "items": [
+   "coll",
+   "close"
+  ],
+  "terms": [
+   "provision",
+   "financial-assets"
+  ]
+ },
+ {
   "id": "ai-driven",
   "kr": "AI-Driven 구축",
   "en": "AI-Driven Implementation",
