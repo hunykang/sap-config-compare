@@ -4651,6 +4651,22 @@ const GLOSSARY = [
   ]
  },
  {
+  "id": "net-realizable-value",
+  "kr": "순실현가능가치",
+  "en": "Net Realizable Value",
+  "abbr": "NRV",
+  "desc": "순실현가능가치는 재고를 정상적으로 팔 때 받을 것으로 예상되는 금액에서 완성 비용과 판매 비용을 뺀 값이다. 재고자산은 취득원가와 순실현가능가치 중 낮은 금액으로 재며, 팔아도 원가를 못 건지는 재고는 결산에서 평가손실로 낮춰 잡는다. SAP에서는 자재원장 결산과 재고 평가가 이 판단을 전표로 옮기는 자리라, 단가가 맞아도 팔릴 가격이 낮으면 장부가 먼저 내려간다.",
+  "area": "xmod",
+  "items": [
+   "close",
+   "gr"
+  ],
+  "terms": [
+   "inventory-accounting",
+   "material-ledger"
+  ]
+ },
+ {
   "id": "ai-driven",
   "kr": "AI-Driven 구축",
   "en": "AI-Driven Implementation",
