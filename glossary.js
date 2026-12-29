@@ -4667,6 +4667,22 @@ const GLOSSARY = [
   ]
  },
  {
+  "id": "government-grant",
+  "kr": "정부보조금",
+  "en": "Government Grant",
+  "abbr": "",
+  "desc": "정부보조금은 조건을 충족하면 기업에 자원을 이전하는 정부지원이다. 한국에서는 기업회계기준서 제1020호에 따라 받은 날에 전액 수익으로 잡지 않고, 보조금으로 보전하려는 관련원가를 비용으로 인식하는 기간에 걸쳐 당기손익으로 인식한다. 자산관련보조금은 이연수익으로 표시하거나 자산 장부금액에서 차감해 표시한다. SAP에서는 보조금 자산의 상각과 이연수익 인식이 본자산과 어긋나지 않게 자산클래스와 계정결정을 먼저 정하는 일이 중요하다.",
+  "area": "aa",
+  "items": [
+   "aa-acctdet",
+   "close"
+  ],
+  "terms": [
+   "asset-class",
+   "depreciation-area"
+  ]
+ },
+ {
   "id": "ai-driven",
   "kr": "AI-Driven 구축",
   "en": "AI-Driven Implementation",
