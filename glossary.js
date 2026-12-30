@@ -4749,5 +4749,18 @@ const GLOSSARY = [
    "ai-native",
    "approval-boundary"
   ]
+ },
+ {
+  "id": "bargain-purchase-gain",
+  "kr": "염가매수차액",
+  "en": "Bargain Purchase Gain",
+  "abbr": "",
+  "desc": "염가매수차액은 사업결합에서 이전대가와 비지배지분의 합계가 식별할 수 있는 순자산의 공정가치보다 적을 때 생기는 차액이다. 한국에서는 기업회계기준서 제1103호에 따라 식별과 측정 절차를 재검토한 뒤에도 남는 금액을 염가매수차익으로 당기손익에 인식한다. 영업권이 반대 방향의 차액이라, 연결 결산에서 투자자본상계와 함께 본다. 현장 기록은 3권 다이어리 5월 30일 절에 있다.",
+  "area": "close",
+  "items": [],
+  "terms": [
+   "goodwill",
+   "consolidation"
+  ]
  }
 ];
