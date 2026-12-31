@@ -4762,5 +4762,21 @@ const GLOSSARY = [
    "goodwill",
    "consolidation"
   ]
+ },
+ {
+  "id": "functional-currency",
+  "kr": "기능통화",
+  "en": "Functional Currency",
+  "abbr": "",
+  "desc": "기능통화는 영업활동이 이루어지는 주된 경제 환경의 통화다. 한국에서는 기업회계기준서 제1021호에 따라 판매가격과 원가에 주로 영향을 미치는 통화를 보고 정하고, 외화거래는 거래일 현물환율로 기록한 뒤 화폐성 외화항목은 보고기간말 마감환율로 다시 잰다. 재무제표를 보여주는 표시통화와 다를 수 있으며, SAP에서는 회사코드 현지통화가 이 자리에 가깝다. 현장 기록은 3권 다이어리 3월 9일 절에 있다.",
+  "area": "gl",
+  "items": [
+   "gl-global-param"
+  ],
+  "terms": [
+   "local-currency",
+   "foreign-currency-valuation",
+   "document-currency"
+  ]
  }
 ];
