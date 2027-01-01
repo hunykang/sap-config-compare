@@ -4778,5 +4778,34 @@ const GLOSSARY = [
    "foreign-currency-valuation",
    "document-currency"
   ]
+ },
+ {
+  "id": "presentation-currency",
+  "kr": "표시통화",
+  "en": "Presentation Currency",
+  "abbr": "",
+  "desc": "표시통화는 재무제표를 표시할 때 사용하는 통화다. 한국에서는 기업회계기준서 제1021호에 따라 어떤 통화로도 재무제표를 보고할 수 있고, 표시통화가 기능통화와 다르면 자산과 부채는 보고기간말 마감환율로, 수익과 비용은 거래일 환율로 환산하며 그 차이는 기타포괄손익으로 인식한다. SAP에서는 그룹통화가 이 자리에 가깝고, 회사코드 현지통화와 다르면 환산 차이가 어디에 쌓이는지 먼저 정해야 한다.",
+  "area": "gl",
+  "items": [
+   "gl-global-param"
+  ],
+  "terms": [
+   "functional-currency",
+   "group-currency",
+   "local-currency"
+  ]
+ },
+ {
+  "id": "borrowing-costs",
+  "kr": "차입원가",
+  "en": "Borrowing Costs",
+  "abbr": "",
+  "desc": "차입원가는 자금 차입과 관련해 생기는 이자와 기타 원가다. 한국에서는 기업회계기준서 제1023호에 따라 적격자산의 취득, 건설, 생산과 직접 관련된 차입원가는 자산 원가에 포함하고, 그 밖의 차입원가는 발생한 기간의 비용으로 인식한다. 건설중자산에 이자를 얹을지 비용으로 뺄지는 준공 전후가 아니라 적격자산인지와 자본화 개시, 중단, 종료 시점으로 가른다. 현장 기록은 3권 다이어리 2월 건설중자산 절에 있다.",
+  "area": "aa",
+  "items": [],
+  "terms": [
+   "auc",
+   "government-grant"
+  ]
  }
 ];
